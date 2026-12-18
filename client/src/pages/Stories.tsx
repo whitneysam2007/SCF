@@ -114,6 +114,7 @@ export default function Stories() {
           </div>
           <div className="grid grid-cols-1 md:grid-cols-2 gap-8 lg:gap-10">
             {[
+              { title: "Charity Vision", desc: "My wife is so beautiful.", videoId: "ydTfijWcpi8" },
               { title: "Charity Vision", desc: "Restoring sight to thousands through affordable eye care.", videoId: "PZNsjotMgEE" },
               { title: "Rising Star", desc: "A child's journey from vulnerability to hope.", videoId: "9X_XSnYdBJM" },
               { title: "The Humble Village", desc: "Children suffering from malnutrition, families with no path forward — and a journey toward food, education, and lasting self-reliance.", videoId: "U-Dxz4URuT0" },
